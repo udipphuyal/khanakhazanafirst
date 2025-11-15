@@ -1,0 +1,46 @@
+{% extends "core/base.html "%}
+{% load static%}
+{%block title%} home{% endblock%}
+{% block hero%}
+<link rel="stylesheet" href="static/core/css/style.css">
+ <div class="maindiv">
+    <!-- Left: Text Content -->
+    <div class="lefttext">
+      <h1>Enjoy Delicious<br>Traditional Food</h1>
+      <p>Good food warms the heart and mends the soul.</p>
+      <button>Order Now →</button>
+    </div>
+
+    <!-- Right: Food Image -->
+    <div class="Rightfoodimage">
+      <img src="/static/core/Images/momo.png" alt="momo" class="Image">
+    </div>
+    </div>
+</section>
+{% endblock%}
+{% block maincontent%}
+<div>
+  <h1 class="populardishes">popular dishes</h1>
+</div>
+<div class="menusection">
+  {% for food in foods%}
+   <div class="box1 box border">
+    <div class="foodimg">
+      <img src="/media/{{food.images}}" alt="panner butter" class="salmonimg">
+      <h1 style="font-size: large;">{{food.foodname}}</h1>
+      <br>
+      <p>{{food.description}}</p>
+      <br>
+      <button>
+        <a href="#">cart →</a>
+      </button>
+    </div>
+   </div>
+   {%endfor%}
+</div>
+<div class="aboutsection">
+  <div class="aboutus">
+    <h1>About us</h1>
+    <p> We provide fresh food</p>
+  </div>
+{% endblock%}

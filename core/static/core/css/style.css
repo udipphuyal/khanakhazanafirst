@@ -1,0 +1,542 @@
+/* === Base Styles === */
+.body, .contactbody {
+  background-color: rgba(247, 247, 215, 0.968);
+}
+
+.maindiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 200px 30px;
+  background-color: rgba(247, 247, 215, 0.968);
+  flex-wrap: wrap;
+}
+
+.lefttext h1 {
+  font-size: 4vh;
+  margin-bottom: 10px;
+}
+
+.lefttext p {
+  font-size: 2.2vh;
+  margin-bottom: 20px;
+}
+
+.lefttext button,
+.foodimg button,
+.btn {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 2vh;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.image {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+}
+
+.Rightfoodimage {
+  max-width: 45%;
+}
+
+.menusection,
+.menusectionitems {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  background-color: rgba(247, 247, 215, 0.968);
+}
+
+.box {
+  height: 440px;
+  display: flex;
+  width: 28%;
+  padding-top: 15px;
+  background-color: rgba(244, 243, 238, 0.712);
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.foodimg {
+  margin-left: 28px;
+  margin-right: 20px;
+  background-size: cover;
+  text-align: center;
+}
+
+.populardishes {
+  font-size: 3vh;
+  background-color: rgba(247, 247, 215, 0.968);
+  text-align: center;
+}
+
+.border:hover,
+.item:hover {
+  border: 2px solid black;
+}
+
+.aboutus {
+  text-align: center;
+  font-style: italic;
+  font-size: 2vh;
+  background-color: rgba(247, 247, 215, 0.968);
+}
+
+.Reservation {
+  min-height: 800px;
+  background-color: rgba(247, 247, 215, 0.968);
+  text-align: center;
+  font-style: italic;
+}
+
+.name,
+.date,
+.time,
+.guest,
+.mobile {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.labelname,
+.datelabel,
+.guestlabel,
+.mobilelabel {
+  margin-right: 0.4rem;
+}
+
+/* ✅ Consistent input field styling */
+.forminput {
+  width: 181px;
+  margin-left: 0.5rem;
+  background-color: antiquewhite;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.contact {
+  text-align: center;
+  margin-top: 5rem;
+}
+
+.contact h1,
+.information h1,
+.opening h1 {
+  font-style: italic;
+  font-size: xx-large;
+}
+
+.information {
+  text-align: center;
+}
+
+.information p {
+  font-size: small;
+  font-weight: 600;
+}
+
+.opening {
+  text-align: center;
+}
+
+.opening h1 {
+  font-weight: 600;
+  font-size: larger;
+}
+
+.title {
+  text-align: center;
+  font-size: x-large;
+  font-style: italic;
+  padding-bottom: 2rem;
+}
+
+.item {
+  height: auto;
+  width: 30%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.img1 {
+  border-radius: 20px;
+  margin-right: 0.8vh;
+  width: 130px;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.berry {
+  font-size: larger;
+  font-style: italic;
+}
+
+.quote {
+  font-size: x-small;
+  font-style: italic;
+}
+
+.checked {
+  color: orange;
+}
+
+.price {
+  margin-top: 1vh;
+}
+
+.foodimg button {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 2vh;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 200px;
+  margin-top: 10px;
+}
+
+/* === Responsive Styles === */
+
+/* Tablet (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .maindiv {
+    flex-direction: column;
+    padding: 100px 20px;
+    text-align: center;
+  }
+
+  .Rightfoodimage {
+    max-width: 80%;
+    margin-top: 30px;
+  }
+
+  .box {
+    width: 40%;
+  }
+
+  .item {
+    width: 45%;
+  }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+  .lefttext h1 {
+    font-size: 3vh;
+  }
+
+  .lefttext p {
+    font-size: 2vh;
+  }
+
+  .btn,
+  .lefttext button,
+  .foodimg button {
+    font-size: 1.8vh;
+    padding: 10px 16px;
+    width: 90%;
+  }
+
+  .maindiv {
+    padding: 80px 15px;
+  }
+
+  .Rightfoodimage {
+    max-width: 100%;
+  }
+
+  .box {
+    width: 90%;
+  }
+
+  .menusection,
+  .menusectionitems {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .item {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    
+  }
+
+  .img1 {
+    max-width: 300px;
+    margin: 0 auto 10px;
+  }
+
+  .name,
+  .date,
+  .time,
+  .guest,
+  .mobile {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .forminput {
+    width: 90%;
+    margin: 0.5rem 0;
+  }
+
+  .contact h1,
+  .information h1,
+  .opening h1 {
+    font-size: x-large;
+  }
+}
+.secondrowmenu {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: space-between; 
+  align-items: center;
+  gap: 10px; 
+  padding: 10px;
+  padding-left: 31px;
+  padding-right: 31px;
+}
+
+/* Responsive adjustments for smaller devices */
+@media (max-width: 768px) {
+  .secondrowmenu {
+    flex-direction: column;
+    align-items: stretch; 
+  }
+}
+.description .btn{
+  color: orange;
+  color: aliceblue;
+}
+#loginform{
+  text-align: center;
+}
+#username{
+  border: 2px solid black;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+#password{
+  border: 2px solid black;
+  border-radius: 10px;
+}
+.login-container h2{
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: x-large;
+}
+#loginform button{
+  margin-top: 2rem;
+  background-color: orange;
+  border-radius: 6px;
+  padding: 10px 16px;
+}
+#registerform{
+  text-align: center;
+}
+#email{
+   border: 2px solid black;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  width: 190px;
+}
+#confirmPassword{
+   border: 2px solid black;
+  border-radius: 10px;
+  margin-top: 1rem;
+}
+#registerform button{
+  margin-top: 2rem;
+  background-color: orange;
+  border-radius: 6px;
+  padding: 10px 16px;
+}
+.register-container h2{
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: x-large;
+}
+.alert-warning{
+ color: red;
+  margin-top: 2rem;
+  border-radius: 6px;
+  padding: 10px 16px;
+}
+.alert-error{
+   color: red;
+  margin-top: 2rem;
+  border-radius: 6px;
+  padding: 10px 16px;
+}
+/* style.css */
+
+/* Basic reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Container for cart */
+.cart-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cart-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2em;
+  color: #333;
+}
+
+/* Table styling */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.cart-table thead {
+  background-color: #f0f0f0;
+}
+
+.cart-table thead th {
+  padding: 12px;
+  text-align: left;
+  font-size: 1.1em;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.cart-table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.cart-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.cart-table tbody td {
+  padding: 12px;
+  vertical-align: middle;
+}
+
+/* Input for quantity */
+.cart-table input[type="number"] {
+  width: 60px;
+  padding: 6px;
+  font-size: 1em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  text-align: center;
+}
+
+/* Price cell */
+.cart-table tbody td:last-child {
+  font-weight: bold;
+  color: #444;
+}
+
+/* Total section */
+.cart-total {
+  text-align: right;
+  font-size: 1.4em;
+  margin-bottom: 20px;
+}
+
+.cart-total strong {
+  color: #111;
+}
+
+/* Actions (buttons etc.) */
+.cart-actions {
+  text-align: right;
+}
+
+.cart-actions .checkout-btn {
+  display: inline-block;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1em;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.cart-actions .checkout-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .cart-container {
+    padding: 20px;
+  }
+
+  .cart-table thead {
+    display: none;
+  }
+
+  .cart-table, 
+  .cart-table tbody, 
+  .cart-table tr, 
+  .cart-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .cart-table tr {
+    margin-bottom: 15px;
+  }
+
+  .cart-table td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+
+  .cart-table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 0;
+    width: 45%;
+    padding-left: 15px;
+    font-weight: bold;
+    text-align: left;
+  }
+}
+#remove{
+  background-color: red;
+}
+

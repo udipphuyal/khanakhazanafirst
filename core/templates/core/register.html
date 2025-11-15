@@ -1,0 +1,29 @@
+{% extends "core/base.html "%}
+{% load static%}
+{%block title%} register page{% endblock%}
+{% block maincontent%}
+ <link rel="stylesheet" href="{%static 'core/css/style.css'%}">
+<div class="register-container">
+    <h2>Create Account</h2>
+    <form id="registerform" method='POST'>
+       {% if messages %}
+      {% for message in messages %}
+      <div class="alert alert-{{ message.tags }}" role="alert">
+     {{ message }}
+    </div>
+     {% endfor %}
+    {% endif %}
+    
+    {%csrf_token%}
+      <label>Username:</label>
+      <input type="text" id="username" name="username" required />
+
+      <br>
+      <label>Password:</label>
+      <input type="password" id="password" name="password" required />
+
+      <br>
+      <button type="submit">Register</button>
+    </form>
+  </div>
+  {%endblock%}    

@@ -1,0 +1,36 @@
+{%extends "core/base.html"%}
+{% load static%}
+{% block title%}contact{% endblock%}
+{% block maincontent%}
+<link rel="stylesheet" href="{%static 'core/css/style.css'%}">
+<body class="contactbody">
+<div class="mainlocation">
+    <div class="contact">
+        <h1>Our location</h1>
+        <p class="location">
+            <strong>Address:</strong><br>
+            Khana khazana resturant<br>
+            city center, hetauda<br>
+            Nepal
+        </p>
+    </div>
+    <br>
+    <div class="information">
+        <h1>Contact information</h1>
+        <p>
+            phone : +977 9863246637<br>
+            email :udipphuyal31@gmail.com
+        </p>
+    </div>
+    <br>
+    <div class="opening">
+        <h1> Opening Hours</h1><br>
+        <p>
+            Monday-Friday:10:00 AM-10:00 PM <br>
+            Saturday-Sunday:11:00 AM-11:00 PM
+        </p>
+
+    </div>
+</div>
+</body>
+{% endblock%}

@@ -1,0 +1,33 @@
+{%extends "core/base.html"%}
+{% load static%}
+{% block title%}menu{% endblock%}
+{% block maincontent%}
+<body class="body">
+<link rel="stylesheet" href="{%static 'core/css/style.css'%}">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<div class="title">fooditems</div>
+<div class="menusectionitems">
+    {% for m in menus%}
+    <div class="items item">
+        <img src="/media/{{m.image}}" alt="milkshake" class="img1">
+        <div class="description">
+            <h1 class="berry">{{m.items_name}}</h1>
+            <p class="quote">{{m.description}}</p>
+            <div class="rating-star">
+                3.0
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star "></span>
+                <span class="fa fa-star "></span>
+            </div>
+            <h3 class="price">RS:{{m.price}}</h3>
+              <button class='btn'>
+            <a href="{%url 'add_cart' m.id%}">Cart</a>
+      </button>
+        </div>
+    </div>
+    {%endfor%}
+</div>
+</body>
+{% endblock%}

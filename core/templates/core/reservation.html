@@ -1,0 +1,40 @@
+{%extends "core/base.html"%}
+{% load static%}
+{% block title%}reservation{% endblock%}
+{% block maincontent%}
+<link rel="stylesheet" href="{%static 'core/css/style.css'%}">
+<div class="Reservation">
+    <h2>Make a reservation</h2>
+    <br>
+    <form class="form" method='post'>
+       <div class="name">
+        <label for="name" class="labelname">Name:</label>
+        <br>
+        <input type="text">
+       </div>
+       <div class="date">
+        <label for="Date"class="datelabel">Date:</label>
+        <br>
+        <input type="date" class="dateinput">
+       </div>
+       <br>
+       <div class="time">
+        <label for="Time" class="Timelabel">Time:</label>
+        <br>
+        <input type="time" class="timeinput">
+       </div>
+       <br>
+       <div class="guest">
+        <label for="no.of guest" class="guestlabel">No.of guest:</label>
+        <input type="number" class="guestinput">
+       </div>
+       <div class="mobile">
+        <label for="mobilenumber" class="mb">Mobile number:</label>
+        <br>
+        <input type="number" class="mobileinput">
+       </div>
+       <br>
+       <button class="btn">Book now</button>
+    </form>
+</div>
+{%endblock%}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+{%load static%}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{%static 'core/css/main.css'%}"> 
+    <title>{% block title%} {% endblock%}</title>
+</head>
+<body>
+  <div style="display: flex; justify-content: space-between; align-items: center; background-color: orange; padding: 10px 20px; color: white; font-family: Arial, sans-serif;">
+    
+    <!-- Left: Project Name -->
+    <div style="font-weight: bold;">
+      KhanaKhazana
+    </div>
+
+    <!-- Center: Home Link -->
+    <div style="flex: 1; text-align: center;">
+      <a href="{% url 'home'%}" style="color: white; text-decoration: none; font-weight: bold;">Home</a>
+
+      <a href="{% url 'menu'%}" style="color: white; text-decoration: none; font-weight: bold; margin-left:0.5vh;">menu</a>
+      <a href="{% url 'contact'%}" style="color: white; text-decoration: none; font-weight: bold; margin-left:0.5vh;;">contact</a>
+      <a href="{% url 'reservation'%}" style="color: white; text-decoration: none; font-weight: bold;margin-left:0.5vh;;">reservation</a>
+      <a href="{% url 'tracking'%}" style="color: white; text-decoration: none; font-weight: bold;margin-left:0.5vh;;">tracking</a>
+    </div>
+
+    <!-- Right: Search and Cart -->
+    <div style="display: flex; align-items: center;">
+      {% if request.user.is_authenticated%}
+      <a href="{% url 'Login'%}" style="color: white; text-decoration: none; font-weight: bold; margin-right:1rem;">Dashboard</a>
+
+
+      {%else%}
+       <a href="{% url 'Register'%}" style="color: white; text-decoration: none; font-weight: bold; margin-right:1rem;">Register</a>
+      <a href="{% url 'Login'%}" style="color: white; text-decoration: none; font-weight: bold; margin-right:1rem;">Login</a>
+
+      {% endif%}
+      </div>
+  </div>
+    {% block navbar%} 
+    {% endblock%}
+    {% block hero%} {% endblock%}
+    {% block maincontent%} {% endblock%}
+    {% block footer%}{%include "core/components/footer.html"%} {% endblock%}
+    <script>
+      document.getElementById('year').textContent=new Date().getFullYear();
+    </script>
+</body>
+</html>
